@@ -1,4 +1,4 @@
-# Network Service Configuration Stack (NSCS)
+**Network Service Configuration Stack (NSCS)**
 
 Network Services Configuration Stack (NSCS) is a mechanism to collect all the network related information of Compute Nodes attached to OpenStack Controller and sync the same to Openflow controller.
 
@@ -39,13 +39,14 @@ pip install -r requirements.txt
 
 Now, we have the NSCS core API installed.
 
-1. Edit ‘/usr/local/etc/crd/nscs.conf’:
+Edit ‘/usr/local/etc/crd/nscs.conf’:
 
 * Replace ‘OPENSTACK_CONTROLLER_IP’ with OpenStack Management IP.
 * Replace ‘OPENSTACK_NETWORKNODE_MANAGEMENT_IP’ with OpenStack Network Node Management IP
 * Replace ‘OPENSTACK_NETWORKNODE_DATA_IP’ with OpenStack Network Node Data IP
-2. Edit /usr/local/etc/crd/api-paste.ini:
+
+Edit /usr/local/etc/crd/api-paste.ini:
 * Replace ‘OPENSTACK_CONTROLLER_IP’ with OpenStack Management IP.
 
-Starting NSCS Server:
+Starting NSCS Server
 * nscs-server --config-file /usr/local/etc/crd/nscs.conf
