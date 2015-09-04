@@ -4,12 +4,19 @@ Installing NSCS modules in OpenStack Controller
 
 This section lists and explains the detailed steps for integrating NSCS with OpenStack.
 
-Note you are installing in seperate machine other than Openstack Machine
+
+***
+
+Note:
+if you are installing in seperate machine other than Openstack Machine
 * apt-get install ubuntu-cloud-keyring
 * echo "deb http://ubuntu-cloud.archive.canonical.com/ubuntu" \
   "trusty-updates/kilo main" > /etc/apt/sources.list.d/cloudarchive-kilo.list 
 * apt-get update
 * apt-get install mariadb-server python-mysqldb pyhton-pip git python-dev
+
+***
+
 
 Database configuration 
 Create crd mysql database and Keystone based User, Service and End point for NSCS.
